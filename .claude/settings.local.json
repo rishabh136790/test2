@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash -n tools/kafka-versions-tools.sh)",
+      "Bash(bash -n config-model-generator/build-config-models.sh)",
+      "Bash(command -v yq)",
+      "Bash(yq --version)",
+      "Bash(command -v mvn)",
+      "Bash(mvn --version)",
+      "Bash(command -v java)",
+      "Bash(java --version)",
+      "Bash(command -v choco)",
+      "Bash(command -v winget)",
+      "Bash(command -v scoop)",
+      "Bash(choco install:*)",
+      "Bash(mkdir -p ~/tools)",
+      "Bash(curl -sL \"https://github.com/mikefarah/yq/releases/download/v4.35.2/yq_windows_amd64.exe\" -o ~/tools/yq.exe)",
+      "Bash(chmod +x ~/tools/yq.exe)",
+      "Bash(~/tools/yq.exe --version)",
+      "Bash(export PATH=\"$HOME/tools:$PATH\")",
+      "Bash(yq eval:*)",
+      "Bash(bash -c ':*)",
+      "Bash(export PATH=\"$HOME/tools:$HOME/tools/apache-maven-3.9.9/bin:$PATH\")",
+      "Bash(export JAVA_HOME=\"/c/Program Files/Common Files/Oracle/Java/javapath/..\")",
+      "Bash(where java:*)",
+      "Read(//c/Program Files/Java//**)",
+      "Read(//c/Program Files/Common Files/Oracle/Java//**)",
+      "Bash(reg query:*)",
+      "Read(//c/Users/akhi/**)",
+      "Bash(export JAVA_HOME=\"/c/Program Files/Java/jdk-25.0.2\")",
+      "Bash(export PATH=\"$HOME/tools:$HOME/tools/apache-maven-3.9.9/bin:$JAVA_HOME/bin:$PATH\")",
+      "Bash(mvn clean:*)"
+    ]
+  }
+}
